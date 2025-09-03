@@ -41,7 +41,7 @@ book-review-app/
 ⚙️ Installation & Setup
 
 Clone the repository:
-git clone https://github.com/your-username/book-review-app.git
+git clone https://github.com/aliopas/book-review-app.git
 cd book-review-app
 
 
