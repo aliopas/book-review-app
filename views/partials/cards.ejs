@@ -1,0 +1,39 @@
+<div class="album py-5 bg-body-tertiary">
+  <div class="container">
+    <div class="row row-cols-2 row-cols-sm-2 row-cols-md-3 row-cols-lg-5">
+    <% books.forEach(book => { %>
+      <div class="col pt-5" data-id="<%= book.id %>">
+        <div class="card shadow-sm position-relative">
+         <img src="<%= book.cover_url %>" class="bd-placeholder-img card-img-top" height="225" width="100%" alt="Book cover">
+  
+          <div class="rating-badge position-absolute top-0 end-0 m-2">
+            ⭐ <%= book.rating %>
+          </div>
+    
+        <div class="card-body">
+          <h5 class="card-text"><%= book.name %></h5>
+          <p class="card-text"><%= book.notes %></p>
+          <div class="d-flex justify-content-between align-items-center">
+            <div class="btn-group">
+              <form action="/view" method="get">
+                <input type="hidden" name="id" value="<%= book.id %>">
+                <button type="submit" class="btn btn-sm btn-outline-secondary">View</button>
+              </form>
+              <form action="/edit" method="post">
+                <input type="hidden" name="id" value="<%= book.id %>">
+                <button type="submit" class="btn btn-sm btn-outline-secondary ms-2">Edit</button>
+              </form>
+            </div>
+            <small class="text-body-secondary"><%= book.day %></small>
+          </div>
+        </div>
+      </div>
+    </div>
+  <% }) %>
+  
+  <% if (typeof message !== "undefined" && message) { %>
+    <h1 id="notfound"><%= message %></h1>
+  <% } %>
+    </div>
+  </div>
+</div>

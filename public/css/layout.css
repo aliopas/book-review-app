@@ -1,0 +1,40 @@
+
+body {
+    background-color: #f8f9fa; /* رمادي فاتح */
+    font-family: Arial, sans-serif;
+  }
+  
+  .bookcover img {
+    max-height: 400px;
+    object-fit: contain;
+  }
+  
+  .rating-badge {
+    background: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 14px;
+  }
+  #notfound{
+    text-align: center;
+    color: red;
+    margin-top: 20px;
+    }
+  
+  .card-text {
+    display: block;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    width: 100%;
+      
+  }
+  .rating-badge {
+    background: rgba(0, 0, 0, 0.7); 
+    color: #fff;
+    padding: 4px 8px;
+    border-radius: 8px;
+    font-size: 14px;
+  }
+  
